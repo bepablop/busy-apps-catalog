@@ -11,3 +11,8 @@ screenshots:
   - screenshots/front-level.png
 back_screenshots:
   - screenshots/back-level.png
+controls:
+  encoder: "Picks a drink, or sets its size and strength."
+  start: "Adds the drink under the wheel. Hold: a new evening."
+  ok: "Sets the drink's size, then its strength. Hold: takes back the last drink."
+  back: "Leaves the drink's settings, then the app."
