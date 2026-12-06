@@ -11,3 +11,8 @@ screenshots:
   - screenshots/front-live.png
 back_screenshots:
   - screenshots/back-live.png
+controls:
+  start: "Starts a virtual contest: press it when you click Start on Codeforces."
+  encoder: "Picks Div. 1 or Div. 2 when both start at the same time."
+  ok: "Confirms the pick; after the results, moves on to the next round."
+  back: "Quits."
