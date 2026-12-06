@@ -11,3 +11,8 @@ screenshots:
   - screenshots/front-1.png
 back_screenshots:
   - screenshots/back-1.png
+controls:
+  start: "Starts the 3, 2, 1, then stops the hidden clock. After a result: back to the start screen."
+  ok: "Same as Start. Hold on the start screen: clears the records."
+  encoder: "Sets the target, from 3 to 100 seconds."
+  back: "Quits."
