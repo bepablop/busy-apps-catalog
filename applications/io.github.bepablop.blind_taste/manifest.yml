@@ -11,3 +11,8 @@ screenshots:
   - screenshots/front-rate.png
 back_screenshots:
   - screenshots/back-rules.png
+controls:
+  encoder: "Sets players and glasses, picks who votes, sets the score, moves the timer by 30 s, browses the awards."
+  ok: "Opens a vote and saves the score; reveals the next place. Hold: one step back."
+  start: "Opens the vote, then the next glass; reveals places and awards. Hold: new game."
+  back: "Leaves; the game is saved."
