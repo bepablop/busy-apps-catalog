@@ -13,3 +13,7 @@ screenshots:
   - screenshots/front-munich.png
 back_screenshots:
   - screenshots/back-munich.png
+controls:
+  encoder: "Goes down the list of departures."
+  start: "Back to the top of the list, with fresh times."
+  back: "Quits."
