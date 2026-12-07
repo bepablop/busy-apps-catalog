@@ -2,11 +2,11 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bepablop/cf_pacer.git
-    commit_sha: c5b77ffe45885c18249794ab8726d885cc4fc99b
+    commit_sha: e4821bc05dabe4aa141551a8176fc820d7218e9a
 category: productivity
 short_description: "Keeps your pace in a Codeforces round: which problem you should be on and how long it has left."
 description: "@CATALOG.md"
-changelog: First release.
+changelog: Solve marks on the progress bar are solid lines now, update screenshot
 screenshots:
   - screenshots/front-live.png
 back_screenshots:
