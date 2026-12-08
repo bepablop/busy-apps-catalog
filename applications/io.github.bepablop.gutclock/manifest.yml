@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bepablop/gutclock.git
-    commit_sha: d07ae40d3f1c3ecde68cb6c469e1b8471487e2c6
+    commit_sha: 8d7c259616b64a1371e59df675226c09dc4a9060
 category: games
 short_description: How well do you feel time? Press Start, count ten seconds in your head, press again.
 description: "@CATALOG.md"
