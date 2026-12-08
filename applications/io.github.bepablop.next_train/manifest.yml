@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bepablop/next_train.git
-    commit_sha: 2b29dba9640341e20181921058227bfd85164403
+    commit_sha: c080ddb0df2e511b44335f990bc83b2544642667
 category: info-feeds
 short_description: Everything leaving from the stations near you, soonest first, with live times in many cities.
 description: "@CATALOG.md"
