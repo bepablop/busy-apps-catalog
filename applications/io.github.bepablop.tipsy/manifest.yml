@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bepablop/tipsy.git
-    commit_sha: 13ba131311bc23622a509f19f66fb6037d8665f5
+    commit_sha: a41527e318596bc1e537b5fc163f0b55d0921e95
 category: utilities
 short_description: "A rough blood alcohol estimate: add your drinks with the wheel and see when you will be under your limit."
 description: "@CATALOG.md"
