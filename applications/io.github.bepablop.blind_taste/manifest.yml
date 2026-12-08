@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bepablop/blind_taste.git
-    commit_sha: 32220834a4ee1562d7c7f58ee9cda722b12f3f70
+    commit_sha: 3feaff02ed36906cb2d1230e8f4109f4276b2787
 category: games
 short_description: "A blind tasting game for a party: the bar shuffles the drinks, everyone scores in secret, then the winner is revealed."
 description: "@CATALOG.md"
